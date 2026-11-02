@@ -1,0 +1,12 @@
+# Local database password - never upload this
+config.properties
+
+# Build output
+target/
+out/
+*.class
+
+# Editor files
+.idea/
+.vscode/
+*.iml
