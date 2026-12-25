@@ -1,4 +1,4 @@
-# Airline Management System
+# Airline Management  System
 
 A Java and MySQL console application for managing flight schedules, bookings, passenger details, and staff information, with separate access for administrators and users.
 
